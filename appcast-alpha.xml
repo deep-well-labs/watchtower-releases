@@ -6,6 +6,30 @@
     <language>en</language>
 
   <item>
+    <title>Angry Porter 0.1.0-alpha.28</title>
+    <pubDate>Wed, 23 Dec 2026 20:48:34 +0000</pubDate>
+    <description sparkle:format="plain-text">- The Overview opens with its status and one next step. A card at the top says what was found, shows each sensor's state as an icon and a word, and offers at most one large button. It puts records that can't be read or aren't arriving first, then a gap in setup, then today's newest flag, then recent activity. It gives no score. While the sensors are still being read, it says it is checking (#856).
+- A record says what it means before its raw text. Select a connection, an agent's action, a flag or a request to quit, and a card says what happened, why it is here, what Angry Porter can't tell and what you can do. The stored record is below it, under "Technical details". Other kinds of record say they have no summary yet. What is stored and exported is unchanged (#858).
+- Setup shows how far each agent has come. The last step counts the agents that have sent a record during the check, and gives each one a state and what to do next. The four steps are named at the top, and Back and Next stay in view (#857).
+- Setup's last step opens the record that proved it. When an agent sends its first record during the check, "See this record" opens that exact one in the timeline. A record from before the check never counts (#857).
+- Stopping an agent now says what it is: a request. "Stop…" reads "Ask Claude Code to quit…" or "Ask Codex to quit…", on a flag's detail, in a session's view and on a flag's notification. The confirmation says what ends if the process quits, that it can't be undone, and that programs it started may keep running. What the button does is unchanged (#859).
+- The result of asking an agent to quit is easier to read. It has a heading: "Request sent", "Process quit", "Still running", or that nothing was sent. "See this in your timeline" opens the record of it. If that record could not be saved, the result says so separately (#859).
+- The quit button now shows in "Replay this session". It was missing there, though a flag's details had it (#859).
+- VoiceOver gets the values, not only their names. A record's fields and steps, and the result of asking an agent to quit, now give their full text to screen readers (#858, #859).
+- Less reading of the store. The Overview's 14-day history reads only the parts of each record it counts, and gives the same figures. The Overview also waits at least five seconds between two reads, so in a busy spell it can be up to five seconds behind. Before a long run of labels from the on-device model, Angry Porter lets go of the records it was holding in memory (#502, #1053).
+- Prices for newer models. Cost estimates now cover Claude Opus 5.6, Claude Sonnet 5.6 and GPT-6.3 Astra, from 2026-12-23. Earlier use of these models still shows no estimate. Prices were read from the providers' pages on 2026-12-23 (#778).
+- The records store stays at format 22. Nothing new is stored or sent.
+- Requires macOS 26 or later on Apple Silicon. For a signed UTC release date of 2026-12-23, this alpha expires at 00:00 UTC on 2027-01-22, measured from release rather than installation. Update to resume recording; existing records remain available under normal retention and monitored traffic continues unchanged.
+- Release-specific signed app and filter checks, clean-Mac installation, activation and uninstall, signed expiration and device checks and the in-place Sparkle upgrade from alpha.27 are unperformed unless the release record says otherwise.</description>
+    <sparkle:version>639</sparkle:version>
+    <sparkle:shortVersionString>0.1.0-alpha.28</sparkle:shortVersionString>
+    <sparkle:channel>alpha</sparkle:channel>
+    <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+    <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+    <enclosure url="https://github.com/deep-well-labs/watchtower-releases/releases/download/v0.1.0-alpha.28/Angry-Porter-0.1.0-alpha.28.dmg" length="33189813" type="application/octet-stream" sparkle:edSignature="yN275++BHvXVrR+IZvUGIDDHP1jpLDlCeUAXBya6PF3m9cRkDCripT0LPZ1oEY3cvWqp0ITgVaIuS2VUD2tVBA=="/>
+  </item>
+
+  <item>
     <title>Angry Porter 0.1.0-alpha.27</title>
     <pubDate>Thu, 03 Dec 2026 16:20:09 +0000</pubDate>
     <description sparkle:format="plain-text">- Coverage's other cards say what is known, and when. Network: "Off", "Not reachable", "Not recording" and "Not saving" each give the notice the Overview already shows, "Not known" says Angry Porter doesn't know if connections are being recorded while a change to the sensor is under way or failed, and "Not checked yet" covers a sensor not read or not connected yet. While the sensor is not on, connected and saving, the last hostname figure stays and says when it was last counted. Tool servers: "Not read yet" or "Out of date" when the check failed, "Partly" when stored records were skipped, and "Observed" in place of "Watching". Presence: "Partly" when the Mac's idle time is unavailable. Standing permissions: "Could not read", "Not checked yet", and "Listed Nov 29" with the inventory's own day in place of "Watching". Every "–" line is kept, and nothing new is read, stored or sent (#551).
